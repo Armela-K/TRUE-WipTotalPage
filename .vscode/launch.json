@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "BC240-DEV",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "OnPrem",
+            "server": "http://true-rsvl-bcapp:8080/BC240-DEV",
+            "serverInstance": "BC240-DEV",
+            "port": 9049,
+            "authentication": "Windows",
+            "startupObjectId": 50038,
+            "startupObjectType": "Page",
+            "tenant": "default",
+            "launchBrowser": true,
+            "schemaUpdateMode": "Synchronize"
+        }
+    ]
+}

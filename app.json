@@ -1,0 +1,45 @@
+{
+  "id": "579524e0-7bbb-4f28-ab3e-570031513f35",
+  "name": "True_WipTotalPage",
+  "publisher": "SSI",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+     {
+      "id": "51473b93-7982-4710-a673-5e293696e49e",
+      "name": "Project Manager",
+      "publisher": "Cost Control Software",
+      "version": "2.0.4.7"
+    },
+    {
+      "id": "01838e42-30b3-41ed-9fbc-e6f09d5c338c",
+      "name": "TRUE-003-Job_Customizations",
+      "publisher": "SSI",
+      "version": "1.0.0.5"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "22.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50949
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "11.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
